@@ -1,0 +1,117 @@
+th, td {
+    border: 1px solid #333;
+    padding: 1px;
+    text-align: left;
+}
+
+thead {
+    background-color: #ddd;
+}
+
+tfoot {
+    background-color: #ddd;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* { /* Toda Pagina */
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilo para configurar logo */
+.logo {
+    width: 100px; /* Define a largura */
+    height: 80px; /* Define a altura */
+    border-radius: 50%; /* Borda arredondada */
+}
+
+/* Formatando o cabeçalho */
+body > header {
+    background-color: rgb(111, 206, 223);
+    color: rgb(211, 50, 50);
+    display: flex; 
+    justify-content: start; 
+    padding: 20px; 
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1100;
+}
+
+header figure {
+    margin: 0 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #000000;
+}
+
+/* Estilos para a lista ordenada */
+ol {
+    margin: 20px auto;
+    width: fit-content; /* deixa a lista centralizada */
+    text-align: left; /* números alinhados corretamente */
+}
+
+ol li {
+    margin: 5px 0; /* espaço entre itens */
+}
+
+/* Estilos para a barra de navegação */
+nav {
+    background-color: rgb(9, 133, 155);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    position: relative;
+    display: block;
+    clear: both;
+    margin-top: 110px;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    color: #fff;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Estilos para o conteúdo principal (main) */
+main {
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+/* Estilos para o rodapé */
+footer {
+    background-color: rgb(111, 206, 223);
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    height: 20px;
+}

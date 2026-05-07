@@ -1,0 +1,109 @@
+*{ /*selecionando a pagina inteira e tirando todos os espacemntos dela */
+    padding: 0;
+    margin: 0;
+}
+
+.logo{    /*arrumando a logo do topo da pagina (.=class)*/
+    width: 100px; /*Define a largura*/
+    height: 80px; /*Define a altura*/
+}
+
+body>header{ /*header que é filho direto do body*/
+  
+    background-color: crimson; /*Cor da parte superior (logo + titulo)*/
+    color: rgb(0, 0, 0);
+    display: flex; /*Ativa o fleBox, Permitindo organizar os elementos*/
+    flex-wrap: wrap; /* permite quebrar linha colocando a logo eo o titulo juntos */
+    position: fixed; /*o conteudo fica fixo na tela, mesmo quando rolar a pagina para baixo*/
+    top: 0; /*gruda o conteudo no topo da pagina*/
+    width: 100%;  /* para ocupar todo espaço da tela */
+    z-index: 1100;/*Mantém o cabeçalho acima dos outros componentes*/
+}
+
+header figure{ /*selecionando a figura dentro do header*/
+     margin-left: 20px; /*Espaço da esquerda*/
+     display: inline-block; /*Permite que a figura fique ao lado do título*/
+}
+
+header h1{
+    display: inline-block; /*Permite que o título fique ao lado da figura*/
+    margin-left: 20px; /*dando espacamento a esquerda*/
+    margin-top: 20px; /*dando espacamento encima da pagina*/
+    font-size: 28px;
+    color: #3d0000;
+}
+
+nav{
+    background-color: lightpink;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px; /*Dando espacamento para desgrudarda borda*/
+    width: 100%;
+    position: relative;
+    display: block;
+    clear: both; /*Impede que elemento fique ao lado do elemento*/
+    z-index: 1000;
+}
+ nav ul{
+    
+    list-style-type: none; /*Tira as bolinhas da lista*/
+    display: flex; /*Ativa o flexbox para organizar os itens da lista um ao lado da outro*/
+    justify-content: center; /*Centraliza os itens da lista horizontalmente*/
+}
+nav ul li{
+    
+    margin: 0 25px; /*Dando espaçamento entre os itens da lista*/
+}
+
+nav ul li a{
+    
+    color: white;
+    text-decoration: none; /*Remove o sublinhado dos links*/
+    display: flex;
+    align-items: center;
+
+}
+
+main{
+    max-width:1000px; /*define que o conteudo principal pode ter apenas 1000px de largura*/
+    margin:auto;  /*centraliza o mai sna tela dividindo a esquerda e a direita*/
+    padding:20px;  /*Cria um espaçamento interno evitando que o conteudo grude na tela*/
+    margin-top: 180px; /* EMPURRA o conteúdo para baixo */
+}
+main{
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 180px;
+    padding: 20px;
+}
+.bloco{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+.imagem img{
+    width: 100%;
+    max-width: 550px;
+}
+
+
+/* TEXTO */
+.descricao{
+    flex: 1;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+
+footer{
+    background-color: crimson;
+    color: antiquewhite;
+    text-align: center;
+    position: fixed; /*Se ajusta de acordo com o conteúdo*/
+    bottom: 0; /*Fixa o rodapé na parte inferior da página*/
+    padding: 10px; /*espaçamento interno do footer*/
+    width: 100%; /* largura do footer para oucupar todo o espaço da tela */
+
+}

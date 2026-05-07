@@ -1,0 +1,142 @@
+*{ /*selecionando a pagina inteira e tirando todos os espacemntos dela */
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh; /* deixa a página ocupar toda a altura da tela */
+    display: flex; /* ativa o flex pra organizar os elementos */
+    justify-content: center; /* centraliza na horizontal */
+    align-items: center; /* centraliza na vertical */
+   
+}
+
+.logo{    /*arrumando a logo do topo da pagina (.=class)*/
+    width: 100px; /*Define a largura*/
+    height: 80px; /*Define a altura*/
+}
+
+body>header{ /*header que é filho direto do body*/
+    background-color: crimson; /*Cor da parte superior (logo + titulo)*/
+    color: rgb(0, 0, 0);
+    display: flex; /*Ativa o fleBox, Permitindo organizar os elementos*/
+    flex-wrap: wrap; /* permite quebrar linha colocando a logo e o titulo juntos */
+    position: fixed; /*o conteudo fica fixo na tela, mesmo quando rolar a pagina para baixo*/
+    top: 0; /*gruda no topo */
+    width: 100%;  /* ocupa toda a tela */
+    z-index: 1100; /*fica acima dos outros elementos*/
+}
+
+header figure{ /*selecionando a figura dentro do header*/
+    margin-left: 20px; /*Espaço da esquerda*/
+    display: inline-block; /*Permite ficar ao lado do título*/
+}
+
+header h1{
+    display: inline-block; /*Permite ficar ao lado da figura*/
+    margin-left: 20px; /*espaçamento esquerdo*/
+    margin-top: 20px; /*espaçamento em cima*/
+    font-size: 28px;
+    color: #3d0000;
+}
+
+/* MENU */
+nav{
+    background-color: lightpink;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    position: relative;
+    display: block;
+    clear: both;
+    z-index: 1000;
+}
+
+nav ul{
+    list-style-type: none; /*tira bolinhas*/
+    display: flex; /*itens lado a lado*/
+    justify-content: center; /*centraliza menu*/
+}
+
+nav ul li{
+    margin: 0 25px; /*espaço entre links*/
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none; /*remove sublinhado*/
+    display: flex;
+    align-items: center;
+}
+
+/* MAIN (conteúdo principal) */
+main {
+    display: flex; /*aside e section lado a lado*/
+    border: 3px solid #000;
+    padding: 10px;
+    width: 1000px;
+    height: 500px;
+}
+
+/* ASIDE (perfil lateral) */
+aside {
+    border: 3px solid rgb(0, 0, 0);
+    width: 30%;
+    padding: 10px;
+    text-align: center;
+}
+
+aside img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; /*imagem redonda*/
+}
+
+aside p {
+    font-size: 20px;
+    line-height: 2; /*espaçamento entre linhas*/
+}
+
+/* SECTION (conteúdo principal) */
+section {
+    width: 70%;
+    padding: 10px;
+}
+video{
+    display: block;
+    width: 600px;
+    margin-left: auto;   /* joga o vídeo para a direita */
+    margin-top: 20px;
+}
+
+audio{
+    display: block;
+    width: 600px;
+    margin-left: auto;   /* fica alinhado com o vídeo */
+    margin-top: 10px;    /* fica logo embaixo do vídeo */
+}
+
+body > h2{
+    text-align: right;   /* deixa os títulos alinhados com o vídeo */
+    margin-right: 0;
+    margin-top: 20px;
+}
+/* POSTS */
+article {
+    border: 1px solid #999;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+/* FOOTER */
+footer{
+    background-color: crimson;
+    color: antiquewhite;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    padding: 10px;
+    width: 100%;
+}
